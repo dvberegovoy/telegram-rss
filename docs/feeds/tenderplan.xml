@@ -8,21 +8,41 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>telegram_rss.py</generator>
     <language>ru</language>
-    <lastBuildDate>Fri, 27 Nov 2026 15:25:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:14:49 +0000</lastBuildDate>
     <item>
-      <title>❓</title>
-      <link>https://telegram.me/tenderplan/1543</link>
-      <description>❓
+      <title>🇷🇺</title>
+      <link>https://telegram.me/tenderplan/1544</link>
+      <description>🇷🇺
  
-Как узнать о закупке еще до публикации в ЕИС
+На рынке российского ПО ожидается рост
 
-Некоторые поставки требуют длительной подготовки. Проверить технические требования, сделать расчеты, собрать прайсы – такая работа может занять недели. Когда тендер уже опубликован, времени на подготовку заявки может не хватить.
+Утверждено 
+Постановление Правительства №1522 от 14.11.2026.
+ В Постановлении установлены порядок и сроки перехода субъектов критической информационной инфраструктуры (КИИ) на российское ПО.
 
-Есть способ узнать о тендере до его публикации. Заказчики планируют закупки по 44-ФЗ и 223-ФЗ заранее – и публикуют план-графики и планы закупок. Если мониторить эти документы, появляется больше времени на подготовку и планирование.
+Кто попал под переход
 
-👉
- Как формируются планы-графики и планы закупок, где они публикуются и как поставщику с ними работать – 
-рассказали в статье.
+Обязанность распространяется на организации, у которых есть значимые объекты КИИ. Это предприятия из сферы энергетики, финансового сектора, транспорта, связи, ОПК, химии, металлургии, здравоохранения и других важных отраслей.
+
+Сроки перехода разные — зависят от условий и категории объекта
+
+🔻
+Самый короткий — до 1 сентября 2028 года: для тех, у кого нет оснований для отсрочки.
+
+🔻
+До 1 января 2031 года — если до 1 января 2028 года заключен договор на разработку и внедрение ПО для конкретного объекта или завершён особо значимый проект.
+
+🔻
+До 1 января 2036 года — для объектов третьей категории значимости, а также если особо значимый проект начат, но не завершен до 1 марта 2028 года.
+
+🔻
+Пять лет с даты внесения в реестр — для объектов, внесенных в реестр начиная с 1 января 2027 года.
+
+Что это значит для поставщиков
+
+Тендеры начнутся уже скоро. Уполномоченные органы должны утвердить отраслевые планы перехода до 20 декабря 2026 года.
+
+#новости_тендеров
  
 
 ☺
@@ -32,48 +52,9 @@ VК
  |
  
 MAX</description>
-      <content:encoded><![CDATA[<tg-emoji emoji-id="5285227157767867475"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29D93.png')"><b>❓</b></i></tg-emoji> <b>Как узнать о закупке еще до публикации в ЕИС</b><br/><br/>Некоторые поставки требуют длительной подготовки. Проверить технические требования, сделать расчеты, собрать прайсы – такая работа может занять недели. Когда тендер уже опубликован, времени на подготовку заявки может не хватить.<br/><br/>Есть способ узнать о тендере до его публикации. Заказчики планируют закупки по 44-ФЗ и 223-ФЗ заранее – и публикуют план-графики и планы закупок. Если мониторить эти документы, появляется больше времени на подготовку и планирование.<br/><br/><tg-emoji emoji-id="5228865083626512217"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9189.png')"><b>👉</b></i></tg-emoji> Как формируются планы-графики и планы закупок, где они публикуются и как поставщику с ними работать – <a href="https://tenderplan.ru/blog/plan-grafik-zakupok-kak-rabotat/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">рассказали в статье.</a> <br/><br/><tg-emoji emoji-id="5357171364669187802"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E298BA.png')"><b>☺</b></i></tg-emoji><a href="https://telegram.me/tenderplan" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"> Telegram</a> | <a href="https://vk.com/tenderplan" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">VК</a> |<a href="https://max.ru/id7325121949_biz" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"><b> </b>MAX</a>]]></content:encoded>
-      <guid isPermaLink="true">https://telegram.me/tenderplan/1543</guid>
-      <pubDate>Fri, 27 Nov 2026 09:15:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>👨‍💼</title>
-      <link>https://telegram.me/tenderplan/1533</link>
-      <description>👨‍💼
- 
-Закупки без ИП: какие варианты есть у самозанятых
-
- 
-
-Чтобы попробовать себя в госзакупках, не обязательно сразу открывать юрлицо или ИП. Можно начать с режима самозанятости (НПД). По данным Минфина, число самозанятых в госзакупках постоянно растет – рынок открыт для новых игроков.
-
-Как работать: определить нишу, пройти регистрацию, изучить правила и начать участвовать. Но есть ограничения: участвовать можно не везде.
-
-В каких закупках может участвовать самозанятый, с чего лучше начать и какие требования закона учитывать – разобрали в карточках 
-💜
-
-#тендеры_с_нуля
-
-☺
- Telegram
- | 
-VК
- |
- 
-MAX</description>
-      <content:encoded><![CDATA[<p><img src="https://cdn4.telesco.pe/file/TQvTCmk9jHNcDOcG9PGvIByTO6_evDHaJY5C0pVGDY6wGGKSkJZdGQVKe8EgZW3aZx37YNjFrG5_aB3o5Ncr9_7CuGw9eQcaRtYrKOoX4YQQ_b1G63QkNu21_mbjqc8uQBxTczRTeob6eRzx2Ac8vc584xVTUVILcpbadFDNC6ST3IAbdYXwetArkDtvfWkfEQBjjT1ThNupoHnTPPkJxu-oSG_GReCR6IsPX-faLuIj68E8MeA4IPKi01MKzibihA35PbSyfV9-Gu03kVq_GfU7xKHCl9DSYnnQ1sSHhnjlBrnVrJcvvWPCflW7LZvSJEeobYdd99Gtck06AOjT1g.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/JQB9E7ydFto-_DYgafbWrJPUxDc7eJcT2ye2zr0lRhMmV3mx7IBXEKbWcTDn4PjX-L6-D6lbCkQpONUg-q0XOqz73F5fO6w3vdKIzwYcz4YUrDkjfQA5CUFjIXKPPTAqjK_U4LsjZyb6XBGinss8Wag7BMWr2wk2jmau1P7VRJptAe4S0ac4IPPpDWdv7yQWdKKDU0kCsVkeBtUCVsCK3-TqX4UFckjLEvk1vOyb0DsGQWbdGeIEkDOD9prXom_lgdDQVr6dQ2BQP9A-KqVKn9lQwOvlsIVLnMqXBqP4J3kDm2NWY-5XTVzEqH3I2PAPAklsSyZRYlXcUEK0J4uaow.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/ntVBCeZ_QqX_-1-JqRFWdxou3UJrIv6vfcS8vVyusKoRVTvx4fxNVvMcbogeskHNOMtyen5dl-y8W6jSWIorweyq98Wwm8yBWYG0H9NRnDSPbvL92hyHtgLbM7K7yMwpq7CpYFUfpTe52kKFEGdjaYSzmOrjJJ9VL4OpiGL2Yo2e1YxBtxdO3jAeW8H619UFaB8rt-chlzFC-thBwMHS8nQCEDwuOmz6Jlmh1YVpTAWYCMGE1tlEXdTkGwD6nzUKhg6azVMM1eA78pJQZ2CWNAFEK_t_Z5RguGf_iTzsmJpGQBKA9OFQVjPIjqLQhRVEZ8sNftBXJCVbYwYmGhyrfg.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/PlxwIgVoG3nWaDf-tmv64r3-nSXKfC3ZK7wqTZ7JZ08zy7Dc_3GWxybdT9D1_BNXv3HBHbTrCW3cpteIXAZqfDZJjuboa4e0AWrU1qQveA78B33R5XKIVNKIHbIJWPdFBWKYdf0h-ko0mlUbwf6-UBktavWQp3Zh_4v5qPzKxgAzljn3-_p1-yqHmZxIGPiaUencMZDBsp6DxxbdHesjoFFn_XM4wu5OL8K1nvgT2xOec-OtLKl07U2M270zslW3QSQhKUaZZk3CLT6bzKW7yXC4iCwP2TXfPa0UPVyyWrzAU0kUsqO0c_d9wn5OcjmK_3QNc4Toc1MpUP3wCrEWWQ.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/iyi0vnBNvYoW_d5VIoQd4szrEylArWvTiigmney_wZHm6wQm1uizvGKPJphBZNNfBl-NkP3GtNBP2pybv_TM10AAlrr5jHpBPfUhqpMufm6jLcSjWJabth1AShOEAFzPjweGb1xyuwvz3-8RJsiNZGBjVmalmA-5-x0JlxGa6FZH6RNAdgkA8OppQth3BojnSP3MWKTF8gwrEiF7Mlreo500WnbN4Y8k3W_lL9KEB56Ennw15cHDeFRjD7qG0-taXdIqsRZNuGPoiZLT1AJHHDE75tP8dumWio2EtSYUywF6GCRG1JvLREh_n920c5neRZVLDdEszfgUPc1TgpPb7Q.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/Wvim3CaKoI_qAgJ2F1OImLYHt2Qe2E3Fx3QWJCY0QK_F-DDGUPqLA129N_0lbVWX1iyeztjM9zBYyG5zgrGH6lHtdNEv5nZyxjT2hWLZNcCxHutgoKYmluufIHtRkDEDmxazi7R9NMSrWgNxGbuBLn-VbzLNdIdZeunFnbWxKM1UQhbBSUDXw_lq4-9doclLuWaYDYeOyyUFkrjesio_Q41T2xJEOSKuMCF9MEgu9_Wb7o7SBnCjhU-FvoZiU6cyr6UCMOmNKTHMcGSxSzSN0sci8ojP0uIVVKEc16DfKqi1YUGdvDuvn_O1L3uk-PlFOQOQQwAEBDEC43vjAyGsGw.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/i7HZ5s8chG89QiZI3tf_UJ1X0cHQVGfLe26zAqW8-C7oabJl_yfJIUZ57uw8yKDFlCt5jOEC5cAJSf88PEF6vK_DYr3MswLlHTrWf4lV-aw0OfIYzLJFDXSkfjGuBiTZO9Y_hQR0M1EhEjLcHd4758Uo7eQhPE5XdsMQyzsqMB4oHZyNiEj2S_zBmStdwYgZF01LxhSe0szyL4s_fXEcNn0obpjhn2Pr_BFLb8Lk0coK_EPZkwBiImdgYvT8Objs9RpTY152d22VEBA4cBFvoxmG--LnkJIPJTk56tb-M0JMl6zeBAczALSRCU7TGfiFK3cs1mNz9UfLsbt1tH3OmQ.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/mzu-kHKDvIVMoo4XnU49Jm9E6iGSs95TM_8Fe4nnMxDbwR1gzS81jugp8uOozrnnPrQSbJp1sAqMxvvteeWepwYpDTkP-btpW9-ZoYggxvWRiaKpBPSSsh0UcnCzjgasyDKpgvFYAizkMHTo0Nwou0e1MhiJOh9k-8mT1El3GaWf0bFN6RTOADxxWWKml9h0AduNggV7rwLFKJpXy1IGU_fGpKgy_RdyYB7aGIg-Zz-1Aa_F_cDqikuep3x838cKlzMLZXsOrcMiyBNk1oWYrn25v247p6JjFb1PWQmiK6pmwwBGeVW7yy4_gjcwzzJw2UDuzWO3thjFOUPmvQMbSA.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/sM9zBEVsVqlQVEzTW1c_-LgndtJPuy548pW6SPalJUJLlvx9m0cHAeIg3upjMUqgmMxq-rUxc-DPuOF_4lwotthaEDTtLN0SWxJ1Gnai7TxQ3TAXI8fkhvZcMjEtddw70yA8GGpZk9rJlOzCkZR7_ZhoRP4278OszyK4_L1DcAsk2-7tja7UM9kxoAygpi8voIuDrLA2t9GyzIPGL27vCrQMYFWS3gWHUqOnXu0VVZcoxCc6ThJnkxPCMkt_JX9VirVapCDtvNooAibN9O26XpCzTY-HWRDBWJmYF7Lg8p3m15fbJAz7K5Jwup9OkQkX4gUcvRtWAmKUVSLQ4l3Xyg.jpg" /></p>
-<p><img src="https://cdn4.telesco.pe/file/rTVMTgLNd_5sQIKhPZYybRBoUkyXg88DqpZey6jv_6_xQvjEQ595x6HEnE8OPdH8CnytuEedZUh2Wenmp2dGhT4cfjN-NsuV2V8dp2BEMRgw64ZQpiO3nhdCbQPFJwjLeiQ09Tv9CRSCUTq2GtrWzIbYIVWLQiQSGdlgvF4KwhQcjijMGvJjx9sP4Ru-AIZrllO-b4y7AymcXQcjnXKp88privkV_1iU2FVxVQicjhKs0FmoeBpq0QvFno5iQwIshNOcsYXdDI87t--PKKQZJ2ZaktW9aHnSSQ5UTE_Pqvawa1yx_4Q3GmzxYhQKF8_HMhptAIwXVGeB46DDM4jO3w.jpg" /></p>
-<tg-emoji emoji-id="5390928897082663005"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F91A8E2808DF09F92BC.png')"><b>👨‍💼</b></i></tg-emoji> <b>Закупки без ИП: какие варианты есть у самозанятых<br/> </b><br/>Чтобы попробовать себя в госзакупках, не обязательно сразу открывать юрлицо или ИП. Можно начать с режима самозанятости (НПД). По данным Минфина, число самозанятых в госзакупках постоянно растет – рынок открыт для новых игроков.<br/><br/>Как работать: определить нишу, пройти регистрацию, изучить правила и начать участвовать. Но есть ограничения: участвовать можно не везде.<br/><br/>В каких закупках может участвовать самозанятый, с чего лучше начать и какие требования закона учитывать – разобрали в карточках <tg-emoji emoji-id="5341641076459462207"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F929C.png')"><b>💜</b></i></tg-emoji><br/><br/><a href="?q=%23%D1%82%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D1%8B_%D1%81_%D0%BD%D1%83%D0%BB%D1%8F">#тендеры_с_нуля</a><br/><br/><tg-emoji emoji-id="5357171364669187802"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E298BA.png')"><b>☺</b></i></tg-emoji><a href="https://telegram.me/tenderplan" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"> Telegram</a> | <a href="https://vk.com/tenderplan" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">VК</a> |<a href="https://max.ru/id7325121949_biz" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"><b> </b>MAX</a>]]></content:encoded>
-      <guid isPermaLink="true">https://telegram.me/tenderplan/1533</guid>
-      <pubDate>Wed, 25 Nov 2026 09:18:01 +0000</pubDate>
+      <content:encoded><![CDATA[<tg-emoji emoji-id="5409260938488458240"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F87B7F09F87BA.png')"><b>🇷🇺</b></i></tg-emoji> <b>На рынке российского ПО ожидается рост</b><br/><br/>Утверждено <a href="http://publication.pravo.gov.ru/document/0001202611180032" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Постановление Правительства №1522 от 14.11.2026.</a> В Постановлении установлены порядок и сроки перехода субъектов критической информационной инфраструктуры (КИИ) на российское ПО.<br/><br/><b>Кто попал под переход</b><br/>Обязанность распространяется на организации, у которых есть значимые объекты КИИ. Это предприятия из сферы энергетики, финансового сектора, транспорта, связи, ОПК, химии, металлургии, здравоохранения и других важных отраслей.<br/><br/><b>Сроки перехода разные — зависят от условий и категории объекта</b><br/><tg-emoji emoji-id="5472123780639769827"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')"><b>🔻</b></i></tg-emoji>Самый короткий — до 1 сентября 2028 года: для тех, у кого нет оснований для отсрочки.<br/><tg-emoji emoji-id="5472123780639769827"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')"><b>🔻</b></i></tg-emoji>До 1 января 2031 года — если до 1 января 2028 года заключен договор на разработку и внедрение ПО для конкретного объекта или завершён особо значимый проект.<br/><tg-emoji emoji-id="5472123780639769827"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')"><b>🔻</b></i></tg-emoji>До 1 января 2036 года — для объектов третьей категории значимости, а также если особо значимый проект начат, но не завершен до 1 марта 2028 года.<br/><tg-emoji emoji-id="5472123780639769827"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94BB.png')"><b>🔻</b></i></tg-emoji>Пять лет с даты внесения в реестр — для объектов, внесенных в реестр начиная с 1 января 2027 года.<br/><br/><b>Что это значит для поставщиков</b><br/>Тендеры начнутся уже скоро. Уполномоченные органы должны утвердить отраслевые планы перехода до 20 декабря 2026 года.<br/><br/><a href="?q=%23%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8_%D1%82%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%D0%BE%D0%B2">#новости_тендеров</a> <br/><br/><tg-emoji emoji-id="5357171364669187802"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E298BA.png')"><b>☺</b></i></tg-emoji><a href="https://telegram.me/tenderplan" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"> Telegram</a> | <a href="https://vk.com/tenderplan" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">VК</a> |<a href="https://max.ru/id7325121949_biz" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"><b> </b>MAX</a>]]></content:encoded>
+      <guid isPermaLink="true">https://telegram.me/tenderplan/1544</guid>
+      <pubDate>Mon, 30 Nov 2026 09:18:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
