@@ -8,7 +8,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>telegram_rss.py</generator>
     <language>ru</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:06:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:24:19 +0000</lastBuildDate>
+    <item>
+      <title>Пост — БГ - Свежие новости рынка</title>
+      <link>https://telegram.me/vmmm_ru/6281</link>
+      <description>Пост — БГ - Свежие новости рынка</description>
+      <content:encoded><![CDATA[(нет текста)]]></content:encoded>
+      <guid isPermaLink="true">https://telegram.me/vmmm_ru/6281</guid>
+      <pubDate>Wed, 02 Dec 2026 07:07:03 +0000</pubDate>
+    </item>
     <item>
       <title>YoFin: декабрьские АВ и инструменты</title>
       <link>https://telegram.me/vmmm_ru/6279</link>
