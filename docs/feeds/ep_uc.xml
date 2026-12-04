@@ -8,7 +8,52 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>telegram_rss.py</generator>
     <language>ru</language>
-    <lastBuildDate>Thu, 03 Dec 2026 05:23:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:10:37 +0000</lastBuildDate>
+    <item>
+      <title>📊</title>
+      <link>https://telegram.me/ep_uc/5948</link>
+      <description>📊
+ 
+Топ-10 аккредитованных удостоверяющих центров за одиннадцать месяцев 2026 года
+
+Общий рост выданных сертификатов на 3 млн. по сравнению с аналогичным периодом прошлого года.
+
+Топ-10 без изменений. УЦ ФНС преодолел отметку в 5 млн., Госключ к ней приблизился и рвётся на первое место.
+
+Если бы постановление Правительства о 
+плате за проверки паспортов
+ действовало с начала этого года, то пришлось бы АУЦ заплатить почти 600 млн.в бюджет (УЦ ФНС, УЦ ФК и Банка России (10 тыс. сертификатов) - в расчете не участвуют), из них около четверти млрд. - только Госключ, ИИТ же коммерческая организация? Долго ещё при таком раскладе Госключ будет бесплатным.
+
+✍️
+"Об ЭП и УЦ"</description>
+      <content:encoded><![CDATA[<p><img src="https://cdn4.telesco.pe/file/bXNZljKcxcKCtS8rIPcrkjYUJ-DmY3KiMEp_8ZQQYVVlYoDRsjSyi0QD3sIGXJMItzZAmLAjGBCYg5oedRdXWLRb4HISrd5eh3ws2JwFvmfSsAYXsxkr488Mc8uGKypkhI5eVTjB2v_BTjx4_DwWBWuX_KbX9Gl_t0cB2oH6McGc1_O3MBEUXews3_lKqJ7H6AwFE948unq2UzPFepnWRRx8tFsVnZykjQM0kZfL2Xnzm4w6w13NAEfuPGqjTutdQEqlnnWzT26aCJey7NUO_OnO1QBxvCkpwXqu4McgizXxHLwQ6nkAfAkNJ38cXEuiV6aepzHVuHKkFluFnlSfoA.jpg" /></p>
+<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F938A.png')"><b>📊</b></i> <b>Топ-10 аккредитованных удостоверяющих центров за одиннадцать месяцев 2026 года<br/></b><br/>Общий рост выданных сертификатов на 3 млн. по сравнению с аналогичным периодом прошлого года.<br/><br/>Топ-10 без изменений. УЦ ФНС преодолел отметку в 5 млн., Госключ к ней приблизился и рвётся на первое место.<br/><br/>Если бы постановление Правительства о <a href="https://telegram.me/ep_uc/5935" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">плате за проверки паспортов</a> действовало с начала этого года, то пришлось бы АУЦ заплатить почти 600 млн.в бюджет (УЦ ФНС, УЦ ФК и Банка России (10 тыс. сертификатов) - в расчете не участвуют), из них около четверти млрд. - только Госключ, ИИТ же коммерческая организация? Долго ещё при таком раскладе Госключ будет бесплатным.<br/><br/><tg-emoji emoji-id="5454152477832134407"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><a href="https://telegram.me/ep_uc" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">"Об ЭП и УЦ"</a>]]></content:encoded>
+      <guid isPermaLink="true">https://telegram.me/ep_uc/5948</guid>
+      <pubDate>Fri, 04 Dec 2026 05:03:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>✍️</title>
+      <link>https://telegram.me/ep_uc/5946</link>
+      <description>✍️
+CA/B Forum задумался о постквантовой криптографии 
+
+Переписка под заголовком 
+Post quantum cryptography transition
+ стартовала сегодня, начал её Курт Рёкс:
+
+Существует ли план, позволяющий нам перейти к постквантовым алгоритмам? Различные организации настоятельно призывают нас к этому. Но базовые требования по-прежнему не позволяют получить такие сертификаты. В настоящее время я считаю это самым большим препятствием.
+
+Можно ли добавить в список разрешенных алгоритмов какие-нибудь новые? Любой вариант лучше нынешней ситуации.
+
+Я бы предпочёл гибриды (RFC10073), и я знаю, что другие люди предпочитают негибриды, и, думаю, нам следует просто добавить оба варианта.
+
+К 
+чему
+ бы это?</description>
+      <content:encoded><![CDATA[<tg-emoji emoji-id="5470060791883374114"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><b>CA/B Forum задумался о постквантовой криптографии <br/></b><br/>Переписка под заголовком <a href="https://groups.google.com/a/groups.cabforum.org/g/servercert-wg/c/H4RvQ04GYco/m/T7HGIXUABgAJ?utm_medium=email&amp;amp;utm_source=footer" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Post quantum cryptography transition</a> стартовала сегодня, начал её Курт Рёкс:<br/><blockquote>Существует ли план, позволяющий нам перейти к постквантовым алгоритмам? Различные организации настоятельно призывают нас к этому. Но базовые требования по-прежнему не позволяют получить такие сертификаты. В настоящее время я считаю это самым большим препятствием.<br/><br/>Можно ли добавить в список разрешенных алгоритмов какие-нибудь новые? Любой вариант лучше нынешней ситуации.<br/><br/>Я бы предпочёл гибриды (RFC10073), и я знаю, что другие люди предпочитают негибриды, и, думаю, нам следует просто добавить оба варианта.</blockquote><br/><br/>К <a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">чему</a> бы это?]]></content:encoded>
+      <guid isPermaLink="true">https://telegram.me/ep_uc/5946</guid>
+      <pubDate>Thu, 03 Dec 2026 17:07:55 +0000</pubDate>
+    </item>
     <item>
       <title>📣</title>
       <link>https://telegram.me/ep_uc/5944</link>
@@ -102,7 +147,7 @@ AzInTelecom
 
 ✍️
 Об ЭП и УЦ</description>
-      <content:encoded><![CDATA[<p><img src="https://cdn4.telesco.pe/file/Qq-OXJw0vnyUAxAqSMiJ4AzjnL_wNj0H-NhG5JqaPNEV24jiI8KS5NEoStLSsitkp2XuToreH6_yaYRHrz1H39Wff3mq3NG5v0m0i59L-Bs_eCeixaC8OmtwevaDBj6YxiSbDfXFtBZohHsqankKnj12iCol28IbcYF_ULnhb5ioXuG2_G8dERQUl3yDSsLVCVd8v6Ng508G00F_TjRHR77VkaB-c8yn_6egcuMaSqDbNnpYyFDqHOR0bHMAISzH3eZ94uFtjmB2wH_-Xy_1KsdEG9uzooCKbPYE6nBL6GhZFmK43pK6OZXJpHaqTqOTXFOMqQdShj9F4KSy7KbD3A.jpg" /></p>
+      <content:encoded><![CDATA[<p><img src="https://cdn4.telesco.pe/file/NHpoBP3iOrvwoPDn-wuKPMxlWsTcSutWd81FYswIP1EFzSvUD75U1M3iAljqSwOYFV1YXSK4PYESl3F1eZmJ2ElNhHryOL0jhsJbBWU5hp-ncEoFWUoUqfNqpUJoWp7U18ZEkAFZHRmjhsBjrrOD2sJ8hVSmjijZBrNFEoe1OoLlJCFGWAV5NhVV1jNa5jcjdEzZb69ZKUqdY8nf99uiNMYWxhPPPCgfkzA6xv2JybU_xN6Q7ndCmp36gUq8mRAl2pQJpT2ahZW3TcYSRCT1aASx35P8nLv4lFOGiUNvZ-FLos5UzDEj164a1K2mrfykAqIBBYzHs1rv_4gLJWo5JA.jpg" /></p>
 <b><tg-emoji emoji-id="5469903029144657419"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F93A3.png')"><b>📣</b></i></tg-emoji></b><b>Подборка самых важных новостей о сфере электронной подписи от нашего канала по итогам ноября 2026 года</b><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/31E283A3.png')"><b>1️⃣</b></i> Продлена аккредитация удостоверяющих центров <a href="https://telegram.me/ep_uc/5898" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Модум</a>, <a href="https://telegram.me/ep_uc/5934" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Роскадастр и АЦ</a>, количество АУЦ не изменилось - 43 шт.<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/32E283A3.png')"><b>2️⃣</b></i> Актуализирован <a href="https://telegram.me/ep_uc/5896" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">состав  Правкомиссии</a>, уполномоченной на принятие решения об аккредитации удостоверяющих центров<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/33E283A3.png')"><b>3️⃣</b></i> Подписан <a href="https://telegram.me/ep_uc/5836" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">первый НПА</a>, связанный с Национальным УЦ - <a href="http://publication.pravo.gov.ru/document/0001202611060033" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">распоряжение</a> Правительства, устанавливающее случаи при которых сертификат безопасности НУЦ прекращает своё действие.<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/34E283A3.png')"><b>4️⃣</b></i> Минцифры для общественного обсуждения размещены проекты: <a href="https://telegram.me/ep_uc/5814" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Положение о ГИС НУЦ</a>, <a href="https://telegram.me/ep_uc/5815" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Правила определения</a> предельного размера платы за создание и выдачу сертификата безопасности НУЦ, <a href="https://telegram.me/ep_uc/5846" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">приказ о формате электронной подписи</a>, обязательного для реализации всеми средствами электронной подписи, <a href="https://telegram.me/ep_uc/5880" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">приказ о внесении изменений согласно 315-ФЗ</a><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/35E283A3.png')"><b>5️⃣</b></i> Подписан <a href="https://telegram.me/ep_uc/5897?comment=242956" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">357-ФЗ</a> о <a href="https://telegram.me/ep_uc/5897" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">платных сертификатах УЦ ФК</a> для части организаций, размер платы определит Правительство<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/36E283A3.png')"><b>6️⃣</b></i> Коммерческие аккредитованные УЦ будут платить <a href="https://telegram.me/ep_uc/5935" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">50 руб. за каждую проверку паспорта</a> с 01.03.2027<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/37E283A3.png')"><b>7️⃣</b></i> Подписан <a href="https://telegram.me/ep_uc/5885" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">приказ Минцифры от 17.11.2026 № 1079</a> о внесении изменений в некоторые НПА в области использования электронной подписи<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/38E283A3.png')"><b>8️⃣</b></i> Минцифры <a href="https://telegram.me/ep_uc/5825" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">подведены итоги</a> обсуждения требований к <a href="https://telegram.me/ep_uc/5828" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">доверенному ПО</a> <br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/39E283A3.png')"><b>9️⃣</b></i> Доступ к личному кабинету ЮЛ/ИП <a href="https://telegram.me/ep_uc/5817" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">переведен на ГОСТ-сертификат</a>, корни которого ведут ведут к корневому Минцифры от <a href="https://telegram.me/ep_uc/4538?comment=193383" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">02.02.2026</a>.<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F949F.png')"><b>🔟</b></i> Верховным Судом утверждена <a href="https://telegram.me/ep_uc/5892" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Концепции цифровой трансформации</a> судебной системы до 2030 года<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/31E283A3.png')"><b>1️⃣</b></i><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/31E283A3.png')"><b>1️⃣</b></i> Полный отчет об инциденте с ключами <a href="https://telegram.me/ep_uc/5874" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">УЦ eMudhra</a> с bugzilla<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/31E283A3.png')"><b>1️⃣</b></i><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/32E283A3.png')"><b>2️⃣</b></i> Международные новости: <a href="https://telegram.me/ep_uc/5854" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">уязвимости</a> в GoSign, Dokobit и других системах ЭП, <a href="https://telegram.me/ep_uc/5856" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Турция и ЕС запускают</a> процесс взаимного признания ЭП, <a href="https://telegram.me/ep_uc/5860" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">AzInTelecom</a> прошел аудит WebTrust for CA,  <a href="https://telegram.me/ep_uc/5871" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Цифровой ID</a> не даёт права подписи, <a href="https://telegram.me/ep_uc/5932" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Латвия переводит</a> свои eID-подписи в облако<br/><br/><tg-emoji emoji-id="5454152477832134407"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><a href="https://telegram.me/ep_uc" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Об ЭП и УЦ</a>]]></content:encoded>
       <guid isPermaLink="true">https://telegram.me/ep_uc/5944</guid>
       <pubDate>Thu, 03 Dec 2026 04:58:17 +0000</pubDate>
@@ -144,130 +189,6 @@ AzInTelecom
       <content:encoded><![CDATA[<tg-emoji emoji-id="5470060791883374114"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><b>Цифровой декрет, как решение проблем взаимного признания электронной подписи </b><br/><br/>В рамках работы по <a href="https://telegram.me/ep_uc/5659" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">взаимному признанию</a> электронной подписи профильные ведомства по цифровому развитию России и Белоруссии вышли на необходимость подготовки межправительственного соглашения, обеспечивающего взаимное доверие к государственным информационным ресурсам двух стран.<br/><br/>Рабочее название такого соглашения - <a href="https://rg.ru/2026/12/01/v-soiuznom-gosudarstve-predlozhili-razrabotat-cifrovoj-dekret.html" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Цифровой декрет</a>.<br/><blockquote>"Говорим об этом уже не первый год. Все принципиальные договоренности давно достигнуты, но "воз и ныне там". А ведь это не политический, а технический вопрос. Но именно он зачастую становится непреодолимым барьером для участия евразийского бизнеса в хозяйственных процессах стран союза", - Президент Республики Беларусь, <a href="https://telegram.me/ep_uc/2497?comment=80739" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">май 2024</a>.</blockquote><br/><a href="https://telegram.me/ep_uc/2497" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Соглашение</a> между Правительством Российской Федерации и Правительством Республики Беларусь о порядке признания электронной подписи, подписано два с половиной года назад - 15.04.2024. План мероприятий<a href="https://telegram.me/ep_uc/3403" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"> утвержден</a> в марте 2025 года, основные комментарии по его реализации были от <a href="https://telegram.me/ep_uc/5049" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">белорусской стороны.</a><br/><br/><tg-emoji emoji-id="5454152477832134407"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><a href="https://telegram.me/ep_uc" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Об ЭП и УЦ</a>]]></content:encoded>
       <guid isPermaLink="true">https://telegram.me/ep_uc/5942</guid>
       <pubDate>Wed, 02 Dec 2026 05:20:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>🔥</title>
-      <link>https://telegram.me/ep_uc/5935</link>
-      <description>🔥
-МВД не услышало бизнес: 50 рублей за запрос остаются  Опубликована сводка предложений к проекту МВД о 50 руб. за каждый запрос к базам данных полиции. МВД ответило формальной отпиской на 81 % замечаний.  Статистика рассмотрения: 
-📊
- Всего поступило: 53 предложения…</description>
-      <content:encoded><![CDATA[<p><img src="https://cdn4.telesco.pe/file/H0fB6yBVWxk-XURNdJSkL14Y5dD0gd1eTS5lJRVq0-Abst1j59AJszdeCEsFDSbiiwkraWmnQ1pFxhAfQwRrqTk7Lg8nsedUQw28HTAY_UazOyVTHfzjwUb1EnnjQVOxMBoMdBKg6M5ffKmyepnXLqXcGH2jeQJ2j0rOtyFc6vs2flCQFkgLAjZ9TJ8rrHsJOYnyDmqHF9TES3-bDsuyBsPHtecVbiZgnsM-L52LSrFzz2D26ZsUsyMQBQo8gduUPdGQWQDiHZHaECaHW1-WWbMRpisHaxiXgmMT3LYWjBJwJgMy0wjmvHWdObVCrzaWKWVcWi37q6kpNSe1KcrR5A.jpg" /></p>
-<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94A5.png')"><b>🔥</b></i>МВД не услышало бизнес: 50 рублей за запрос остаются  Опубликована сводка предложений к проекту МВД о 50 руб. за каждый запрос к базам данных полиции. МВД ответило формальной отпиской на 81 % замечаний.  Статистика рассмотрения: <i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F938A.png')"><b>📊</b></i> Всего поступило: 53 предложения…]]></content:encoded>
-      <guid isPermaLink="true">https://telegram.me/ep_uc/5935</guid>
-      <pubDate>Tue, 01 Dec 2026 06:00:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>✍️</title>
-      <link>https://telegram.me/ep_uc/5934</link>
-      <description>✍️
-В ожидании восьмого протокола Правкомиссии
-
-Повторяется история 
-24 ноября
-, только на этот раз в отношении 
-УЦ Роскадастра
-. Аккредитация УЦ истекла вчера, 
-перечень
- на сайте Минцифры от 24.11.2026 информацию о новой аккредитации не содержит (файл 24 ноября на сайте 
-обновили
- после обеда). Решением могло бы быть самостоятельное информирование УЦ о получении новой аккредитации на основании полученного протокола Правкомиссии. Завтра аккредитация истекает у Аналитического центра... успели они попасть в восьмой протокол Правкомиссии скоро узнаем.
-
-✍️
-Об ЭП и УЦ</description>
-      <content:encoded><![CDATA[<tg-emoji emoji-id="5470060791883374114"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><b>В ожидании восьмого протокола Правкомиссии</b><br/><br/>Повторяется история <a href="https://telegram.me/ep_uc/5898" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">24 ноября</a>, только на этот раз в отношении <a href="https://uc.kadastr.ru/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">УЦ Роскадастра</a>. Аккредитация УЦ истекла вчера, <a href="https://adm.digital.gov.ru/app/uploads/2026/11/3ac382_perechen-akkreditovannyh-udostoveryayushhih-czentrov-na-24.11.2026.xlsx" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">перечень</a> на сайте Минцифры от 24.11.2026 информацию о новой аккредитации не содержит (файл 24 ноября на сайте <a href="https://telegram.me/ep_uc/5898?comment=241983" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">обновили</a> после обеда). Решением могло бы быть самостоятельное информирование УЦ о получении новой аккредитации на основании полученного протокола Правкомиссии. Завтра аккредитация истекает у Аналитического центра... успели они попасть в восьмой протокол Правкомиссии скоро узнаем.<br/><br/><tg-emoji emoji-id="5454152477832134407"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><a href="https://telegram.me/ep_uc" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">Об ЭП и УЦ</a>]]></content:encoded>
-      <guid isPermaLink="true">https://telegram.me/ep_uc/5934</guid>
-      <pubDate>Tue, 01 Dec 2026 05:35:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>🎄</title>
-      <link>https://telegram.me/ep_uc/5933</link>
-      <description>🎄
- 
-Конец года — время подводить итоги, строить планы и искать новые идеи!
-
-В преддверии Нового года состоится профессиональная встреча специалистов, для которых документы — не просто набор регламентов и процедур, а важная часть эффективной работы организации.
-
-МАРАФОН МАСТЕР-КЛАССОВ 2026
- 
-«Эффективное управление документами»
- — это:
-
-🔹
- обмен лучшими практиками в сфере управления документами;
-
-🔹
- практические рекомендации экспертов отрасли;
-
-🔹
- демонстрация прикладных решений лидеров рынка;
-
-🔹
- площадка, где деловое общение превращается в праздник, а профессиональный рост встречается с магией Нового года! 
-🎄
-
-🗓️
- 
-Когда:
- 23 декабря 2026 года
-
-🏢
- 
-Где:
- Москва, площадь Евразии, 2, гостиница «Рэдиссон Славянская».
-
-🗣️
- 
-Кто участвует:
- руководители подразделений и специалисты, ответственные за работу с документами в организациях крупного/среднего бизнеса и в коммерческих банках.
-
-🏆
- В рамках Марафона состоится 
-конкурс «Эффективное управление документами
-»
-. Будут вручены награды организациям, чьи системы управления документами доказали свою эффективность, надёжность и способность приносить бизнесу измеримую пользу.
-
-🥂
- А финальным аккордом этой большой профессиональной встречи станет гала-ужин с развлекательной программой!
-
-Встречаемся через месяц в Рэдиссон Славянская! 
-🎯
-
-🔗
- 
-Регистрация участников и подробности:
- 
-https://ditad.ru/marafon2026/
-
-✍️
-Канал «Об ЭП и УЦ» является информационным партнером мероприятия</description>
-      <content:encoded><![CDATA[<p><img src="https://cdn4.telesco.pe/file/MfXUxifxPAbe3fEjuypP_mTHQb1HLYue1HkPC4ZeHfvFtSUcU7A7wFiY0xx0UQe0EhiY70bEgA4KkRMupqdB94p5TPweskaHezdE8BfptlLr1Txi2fsbCnFEm9cUAFtVLZR2SYTjBvHgTfvyeoqwiSRaHXLjRjGeALI6cQ0G0705vk2hNKSJD02uhePe9cKV4binQAaLsYuC6Igfe1BNLgfvzYIUmSW0Hb0vdlKk0KUXttlg5n_yPVKTvvgWE8-AYeOV0tckMyumzJ56OBnwAtJOTkyRA01Z60my-P5SngCYA7R7-LA_vffPp02L_N0JQXVau0EdHNUxYLOvgxbf_g.jpg" /></p>
-<i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E84.png')"><b>🎄</b></i> <b>Конец года — время подводить итоги, строить планы и искать новые идеи!</b><br/><br/>В преддверии Нового года состоится профессиональная встреча специалистов, для которых документы — не просто набор регламентов и процедур, а важная часть эффективной работы организации.<br/><br/><a href="https://ditad.ru/marafon2026/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"><b><u>МАРАФОН МАСТЕР-КЛАССОВ 2026</u></b></a><i> </i><b>«Эффективное управление документами»</b> — это:<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')"><b>🔹</b></i> обмен лучшими практиками в сфере управления документами;<br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')"><b>🔹</b></i> практические рекомендации экспертов отрасли;<br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')"><b>🔹</b></i> демонстрация прикладных решений лидеров рынка;<br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F94B9.png')"><b>🔹</b></i> площадка, где деловое общение превращается в праздник, а профессиональный рост встречается с магией Нового года! <i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8E84.png')"><b>🎄</b></i><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9793.png')"><b>🗓️</b></i> <b>Когда:</b> 23 декабря 2026 года<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8FA2.png')"><b>🏢</b></i> <b>Где:</b> Москва, площадь Евразии, 2, гостиница «Рэдиссон Славянская».<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F97A3.png')"><b>🗣️</b></i> <b>Кто участвует:</b> руководители подразделений и специалисты, ответственные за работу с документами в организациях крупного/среднего бизнеса и в коммерческих банках.<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8F86.png')"><b>🏆</b></i> В рамках Марафона состоится <a href="https://ditad.ru/polozhenie-o-konkurse-effektivnoe-upravlenie-documentami/" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank"><u>конкурс «Эффективное управление документами</u></a><u>»</u>. Будут вручены награды организациям, чьи системы управления документами доказали свою эффективность, надёжность и способность приносить бизнесу измеримую пользу.<br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09FA582.png')"><b>🥂</b></i> А финальным аккордом этой большой профессиональной встречи станет гала-ужин с развлекательной программой!<br/><br/>Встречаемся через месяц в Рэдиссон Славянская! <i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F8EAF.png')"><b>🎯</b></i><br/><br/><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/F09F9497.png')"><b>🔗</b></i> <b>Регистрация участников и подробности:</b><u> </u><a href="https://ditad.ru/marafon2026/" rel="noopener" target="_blank">https://ditad.ru/marafon2026/</a><br/><br/><tg-emoji emoji-id="5470060791883374114"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji>Канал «Об ЭП и УЦ» является информационным партнером мероприятия]]></content:encoded>
-      <guid isPermaLink="true">https://telegram.me/ep_uc/5933</guid>
-      <pubDate>Tue, 01 Dec 2026 05:30:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Международные новости. Латвия переводит свои eID-подписи в облако</title>
-      <link>https://telegram.me/ep_uc/5932</link>
-      <description>Международные новости. Латвия переводит свои eID-подписи в облако
-
-С 1 декабря 2026 года 
-в Латвии
- начнет внедряться решение "удалённой квалифицированной электронной подписи" (Attālināts eID paraksts). Владельцы eID-карт с чипом Cosmo 8.1, сертификация которых истекает 9 декабря, больше не смогут их использовать для хранения ключей ЭП и квалифицированных сертификатов, но смогут продолжать их использовать для доступа к технологии "облачной ЭП" через инфраструктуру LVRTC (Латвийский центр радио и телевидения).
-
-Причина такого перехода - регламент ЕС eIDAS 2.0. На чипы Cosmo 8.1, которые применялись в партии eID-карт, выданных в период с сентября 2019 года по январь 2026 года, истекает сертификация, и они перестают быть устройствами создания квалифицированной электронной подписи (QSCD) после 9 декабря 2026 года. LVRTC совместно с Управлением по делам гражданства и миграции,  Министерство регионального развития разработали решение для удалённой подписи: закрытый ключ хранится в облаке LVRTC, а eID-карта используется для подтверждения личности при подписании.
-
-Согласно данным LVRTC, после 9 декабря изменения могут затронуть более 346 тыс. карт. eID-карту не нужно менять, она по-прежнему действительна как удостоверение личности и проездной документ, а также для электронной аутентификации. Пользователи мобильного приложения eParaksts mobile не затронуты, поскольку приложение изначально использует облачную архитектуру и не зависит от чипа физической карты.
-
-С 1 декабря при подписании документов на 
-eparaksts.lv
- или в eParakstītājs 3.0 необходимо выбрать опцию "Attālināts eID paraksts". При подключении можно использовать мобильное приложение eID Scan (сканирование карты телефоном) или традиционное устройство чтения карт. LVRTC рекомендует до 1 декабря обновить eID Scan и eParakstītājs 3.0 до последних версий. Сертификаты на затронутых картах будут постепенно аннулироваться в период с 1 по 9 декабря, пользователи получат уведомление, новая функция будет доступна автоматически.
-
-✍️
-"Об ЭП и УЦ"</description>
-      <content:encoded><![CDATA[<b>Международные новости. Латвия переводит свои eID-подписи в облако</b><br/><br/>С 1 декабря 2026 года <a href="https://telegram.me/ep_uc/5008" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">в Латвии</a> начнет внедряться решение "удалённой квалифицированной электронной подписи" (Attālināts eID paraksts). Владельцы eID-карт с чипом Cosmo 8.1, сертификация которых истекает 9 декабря, больше не смогут их использовать для хранения ключей ЭП и квалифицированных сертификатов, но смогут продолжать их использовать для доступа к технологии "облачной ЭП" через инфраструктуру LVRTC (Латвийский центр радио и телевидения).<br/><br/>Причина такого перехода - регламент ЕС eIDAS 2.0. На чипы Cosmo 8.1, которые применялись в партии eID-карт, выданных в период с сентября 2019 года по январь 2026 года, истекает сертификация, и они перестают быть устройствами создания квалифицированной электронной подписи (QSCD) после 9 декабря 2026 года. LVRTC совместно с Управлением по делам гражданства и миграции,  Министерство регионального развития разработали решение для удалённой подписи: закрытый ключ хранится в облаке LVRTC, а eID-карта используется для подтверждения личности при подписании.<br/><br/>Согласно данным LVRTC, после 9 декабря изменения могут затронуть более 346 тыс. карт. eID-карту не нужно менять, она по-прежнему действительна как удостоверение личности и проездной документ, а также для электронной аутентификации. Пользователи мобильного приложения eParaksts mobile не затронуты, поскольку приложение изначально использует облачную архитектуру и не зависит от чипа физической карты.<br/><br/>С 1 декабря при подписании документов на <a href="http://eparaksts.lv/" rel="noopener" target="_blank">eparaksts.lv</a> или в eParakstītājs 3.0 необходимо выбрать опцию "Attālināts eID paraksts". При подключении можно использовать мобильное приложение eID Scan (сканирование карты телефоном) или традиционное устройство чтения карт. LVRTC рекомендует до 1 декабря обновить eID Scan и eParakstītājs 3.0 до последних версий. Сертификаты на затронутых картах будут постепенно аннулироваться в период с 1 по 9 декабря, пользователи получат уведомление, новая функция будет доступна автоматически.<br/><br/><tg-emoji emoji-id="5454152477832134407"><i class="emoji" style="background-image:url('//telegram.org/img/emoji/40/E29C8D.png')"><b>✍️</b></i></tg-emoji><a href="https://telegram.me/ep_uc" onclick="return confirm('Open this link?\n\n'+this.href);" rel="noopener" target="_blank">"Об ЭП и УЦ"</a>]]></content:encoded>
-      <guid isPermaLink="true">https://telegram.me/ep_uc/5932</guid>
-      <pubDate>Tue, 01 Dec 2026 05:17:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
